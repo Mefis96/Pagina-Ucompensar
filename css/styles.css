@@ -1,0 +1,346 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+}
+
+/*  HEADER */
+
+.top-menu {
+  width: 100%;
+  background: white;
+  margin-left: 140px;
+  margin-top: 45px;
+}
+
+.top-menu-list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-top: -28px;  
+}
+
+.top-menu-list a {
+  font-style: italic;
+  font-size: 14px;
+  text-decoration: none;
+  color: #00223b;
+  padding: 0 4px;
+  position: relative;
+ white-space: nowrap;
+ font-weight: 400px;
+}
+
+
+.top-menu-list li a:hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: #00223b;
+  font-size: 2px;
+}
+
+.btn-trabaja {
+  background: #FF7300;
+  color: white !important;
+  padding: 5px 15px;
+  border-radius: 10px;
+  font-style: normal; 
+  font-size: 12px;
+  border-bottom: 2px solid white; 
+}
+
+
+.header-container {
+  width: 95%;
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  
+}
+
+.logo {
+  height: 42px; 
+  margin-top: 10px;
+  margin-right: 20px;
+}
+.logo-box {
+  margin-left: 25px;  
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin-left: 200px;
+  gap: 8px;
+}
+
+.menu li {
+  margin-left: 25px;
+  display: flex;
+  align-items: center;  
+  margin-top: -20px;
+  
+}
+
+.menu a {
+  color: #00223b;;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  justify-content: center;
+ 
+  
+}
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 25px; 
+}
+
+.menu a:hover {
+    color: #ff5c00; 
+}
+
+
+
+.banner {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.banner-img {
+    width: 100%;          
+    height: auto;         
+    display: block;       
+}
+
+
+.proposito {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.proposito-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    
+}
+
+
+footer {
+    background: #4e5357;
+    color: white;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-info{
+    font-size: 12px;
+}
+
+.footer-info,
+.footer-sedes,
+.footer-cert {
+    width: 30%;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+.social span {
+    display: inline-block;
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.footer-cert {
+    display: flex;
+    gap: 10px;
+}
+
+.cert-box {
+    width: 60%;
+    margin-left: 0 !important;
+    background-color: #707070;
+    padding: 20px;
+    color: #ffffff !important;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.cert-box p {
+    font-size: 12px;
+}
+.certificaciones{
+    margin-left:300px;
+    box-sizing: border-box;
+    margin-top: -150px;
+}
+h3 {
+    color: #ff5c00;
+    margin-bottom: .5rem;
+    box-sizing: border-box;
+}
+.calle {
+    margin-left: 160px;
+    margin-top: -160px;
+    border-bottom: 8px white;
+}
+.Villavicencio {
+    margin-left: 160px;
+}
+
+.carrusel {
+    position: relative;
+    max-width: 1920px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.carrusel img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.slides {
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+}
+
+.fade {
+    animation: fadeEffect 1s;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+
+.dots {
+    position: absolute;
+    bottom: 12px;      
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    z-index: 10;
+}
+
+.dot {
+     height: 20px;
+    width: 20px;
+    margin: 0 0.2em;
+    margin-right: 0.1em;
+    display: inline-block;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    cursor: pointer;
+    background-color: transparent; 
+}
+
+.active {
+    background-color: #fff !important; 
+    border-color: #fff;
+}
+
+.Informacion {
+    margin-top: 50px;
+}
+.gif{
+    margin-top: 80px;
+}
+
+.ws {
+  position: fixed;
+  bottom: 80px;   
+  right: 40px;    
+  width: 75px;    
+  height: auto;
+  z-index: 999;   
+  cursor: pointer;
+}
+.institucion {
+    color: #ff5c00;
+}
+.email{
+    color: #ff5c00;
+}
+.line{
+    margin-top: 30px;
+    border-bottom: 1px solid #bdbdbd;
+}
+.final h3{
+    text-align: center;
+    margin-top: 10px;
+}
+.final-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-top: -28px; 
+    text-align: center;
+    margin-left: 600px;
+    
+}
+.final-menu li a {
+    color: white;  
+    text-decoration: none;  
+    font-size: 12px;
+}
+.final-menu li a:hover {
+    color: #FF8000; 
+}
+
+.btn-trabaja:hover {
+    border-bottom: 2px solid white; 
+}
+.social{
+    margin-left: 220px;
+    white-space: nowrap;
+    margin-top: -35px;
+}
